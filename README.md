@@ -58,7 +58,3 @@ This project replaces manual, paper-based bus ticketing with a structured databa
 - Mobile app support
 
 
-
-## 📜 License
-
-This project is open for educational use. Feel free to fork and modify.
