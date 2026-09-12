@@ -48,22 +48,6 @@ This project replaces manual, paper-based bus ticketing with a structured databa
    ```
 5. Run queries from `queries.sql` to test functionality
 
-## 📄 Sample Queries
-
-```sql
--- Find available seats for a route on a given date
-SELECT s.schedule_id, b.bus_number, s.departure_time, 
-       (b.total_seats - COUNT(r.reservation_id)) AS available_seats
-FROM Schedule s
-JOIN Bus b ON s.bus_id = b.bus_id
-LEFT JOIN Reservation r ON s.schedule_id = r.schedule_id AND r.status = 'Confirmed'
-WHERE s.date = '2026-09-15'
-GROUP BY s.schedule_id, b.bus_number, s.departure_time, b.total_seats;
-
--- List all reservations made by a passenger
-SELECT * FROM Reservation WHERE passenger_id = 1;
-```
-
 
 
 ## 🚀 Future Improvements
