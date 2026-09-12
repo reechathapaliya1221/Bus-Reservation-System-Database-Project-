@@ -30,11 +30,6 @@ This project replaces manual, paper-based bus ticketing with a structured databa
 - **Reservation** — reservation_id, passenger_id, schedule_id, seat_number, booking_date, status
 
 
-## 🛠️ Tech Stack
-
-- **Database:** MySQL / Oracle / PostgreSQL *(update with the one you used)*
-- **Query Language:** SQL / PL-SQL
-- *(Add frontend/backend tech here if this isn't a database-only project)*
 
 ## ⚙️ Setup & Installation
 
